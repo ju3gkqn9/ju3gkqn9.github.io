@@ -1,0 +1,1430 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI短剧_免费在线观看_AI短剧免费版在线观看_高清正版</title>
+<meta name="description" content="AI短剧官方网站，提供AI短剧免费版在线观看、高清正版独播剧集与原创AI短剧精品内容，汇聚AI短剧创作者社区与内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1024'/%3E%3Cpath d='M24 18l24 14-24 14z' fill='%2300e5a0'/%3E%3Ccircle cx='18' cy='18' r='4' fill='%23ff3d7f'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#070a18;
+  --bg2:#0d1226;
+  --panel:#121a33;
+  --panel2:#16203d;
+  --line:rgba(255,255,255,.08);
+  --txt:#e8ecf8;
+  --sub:#9aa6c4;
+  --neon:#00e5a0;
+  --neon2:#38e8ff;
+  --pink:#ff3d7f;
+  --violet:#8a6bff;
+  --amber:#ffc857;
+  --radius:18px;
+  --head-h:64px;
+  --notice-h:40px;
+  --maxw:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head-h) + var(--notice-h) + 12px)}
+body{
+  margin:0;background:
+    radial-gradient(1100px 620px at 82% -8%, rgba(138,107,255,.20), transparent 60%),
+    radial-gradient(900px 520px at 6% 4%, rgba(0,229,160,.14), transparent 58%),
+    var(--bg);
+  color:var(--txt);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.72;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.28;letter-spacing:.2px}
+p{margin:0 0 1em}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+::selection{background:rgba(0,229,160,.32)}
+
+/* ===== 吸顶 ===== */
+.stick-top{
+  position:sticky;top:0;z-index:80;
+}
+.announce{
+  height:var(--notice-h);display:flex;align-items:center;
+  background:linear-gradient(90deg,#101a33,#1b1240 55%,#0d2231);
+  border-bottom:1px solid var(--line);
+  font-size:13px;color:#cfd8ee;overflow:hidden;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;min-width:0}
+.announce .tag{
+  flex:0 0 auto;background:var(--neon);color:#04160f;font-weight:700;
+  font-size:11px;letter-spacing:1px;padding:2px 8px;border-radius:999px;
+}
+.announce .roll{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
+.announce a{color:var(--neon2)}
+.announce .roll b{color:var(--amber);font-weight:600}
+
+header.site{
+  height:var(--head-h);
+  background:rgba(8,12,26,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+header.site .wrap{height:100%;display:flex;align-items:center;gap:22px}
+.logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--neon),var(--neon2) 58%,var(--violet));
+  display:grid;place-items:center;box-shadow:0 0 22px rgba(0,229,160,.35);
+}
+.logo .mark svg{width:18px;height:18px}
+.logo .txt{font-weight:800;font-size:17px;letter-spacing:.6px}
+.logo .txt small{display:block;font-size:10px;letter-spacing:2.4px;color:var(--sub);font-weight:500}
+nav.main{display:flex;gap:4px;flex:1 1 auto;min-width:0;overflow:hidden}
+nav.main a{
+  font-size:14px;color:#c3ccea;padding:8px 12px;border-radius:10px;white-space:nowrap;
+  transition:.22s;
+}
+nav.main a:hover{background:rgba(0,229,160,.10);color:var(--neon)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search{
+  display:flex;align-items:center;gap:8px;background:var(--panel);
+  border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 14px;width:250px;
+  transition:.25s;
+}
+.search:focus-within{border-color:rgba(0,229,160,.55);box-shadow:0 0 0 3px rgba(0,229,160,.12)}
+.search input{
+  background:none;border:none;outline:none;color:var(--txt);font-size:13.5px;width:100%;
+}
+.search input::placeholder{color:#6b779b}
+.search button{
+  background:linear-gradient(135deg,var(--neon),var(--neon2));color:#04160f;
+  font-weight:700;font-size:12.5px;padding:6px 13px;border-radius:999px;
+}
+.search-msg{
+  position:absolute;right:24px;top:calc(var(--notice-h) + var(--head-h) + 8px);
+  background:#18224a;border:1px solid rgba(0,229,160,.3);color:#d8e5ff;
+  font-size:13px;padding:8px 14px;border-radius:12px;display:none;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.45);
+}
+.burger{display:none;width:40px;height:38px;border-radius:10px;border:1px solid var(--line);place-items:center;background:var(--panel)}
+.burger span{display:block;width:17px;height:2px;background:#d6dff5;margin:2.4px 0;border-radius:2px;transition:.24s}
+.burger.on span:nth-child(1){transform:translateY(4.6px) rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){transform:translateY(-4.6px) rotate(-45deg)}
+
+/* ===== 通用 ===== */
+section{position:relative;padding:66px 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;
+  color:var(--neon);text-transform:uppercase;margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:22px;height:2px;background:linear-gradient(90deg,var(--neon),transparent)}
+h2.sec-title{font-size:29px;font-weight:800;letter-spacing:.4px}
+h2.sec-title em{font-style:normal;color:var(--neon)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head p{color:var(--sub);font-size:14px;max-width:560px;margin:0}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px 20px;border-radius:999px;font-size:14px;font-weight:600;
+  border:1px solid var(--line);transition:.22s;background:transparent;color:var(--txt);
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--neon),var(--neon2));color:#04160f;border-color:transparent;box-shadow:0 10px 26px rgba(0,229,160,.22)}
+.btn-ghost:hover{border-color:rgba(0,229,160,.55);color:var(--neon)}
+.card{
+  background:linear-gradient(170deg,var(--panel),var(--bg2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  transition:.28s;min-width:0;
+}
+.card:hover{border-color:rgba(0,229,160,.32);transform:translateY(-3px);box-shadow:0 18px 40px rgba(0,0,0,.42)}
+.chip{
+  display:inline-block;font-size:11.5px;padding:3px 10px;border-radius:999px;
+  background:rgba(0,229,160,.10);color:var(--neon);border:1px solid rgba(0,229,160,.25);
+}
+.chip.violet{background:rgba(138,107,255,.13);color:#b4a1ff;border-color:rgba(138,107,255,.3)}
+.chip.pink{background:rgba(255,61,127,.12);color:#ff89b0;border-color:rgba(255,61,127,.28)}
+.chip.amber{background:rgba(255,200,87,.12);color:#ffd47e;border-color:rgba(255,200,87,.28)}
+.thumb{position:relative;border-radius:14px;overflow:hidden;background:#0a1024;aspect-ratio:16/9}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb .play{
+  position:absolute;inset:0;display:grid;place-items:center;
+  background:linear-gradient(180deg,rgba(4,8,20,.05),rgba(4,8,20,.55));
+  opacity:0;transition:.25s;
+}
+.card:hover .thumb .play,.thumb:hover .play{opacity:1}
+.play-dot{
+  width:46px;height:46px;border-radius:50%;background:rgba(0,229,160,.92);
+  display:grid;place-items:center;box-shadow:0 0 26px rgba(0,229,160,.5);
+}
+.play-dot svg{width:16px;height:16px;fill:#04160f;margin-left:2px}
+
+/* ===== HERO ===== */
+.hero{padding:56px 0 40px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:46px;align-items:center}
+.hero h1{
+  font-size:clamp(30px,4.4vw,54px);font-weight:900;line-height:1.16;letter-spacing:-.5px;
+  background:linear-gradient(100deg,#ffffff 30%,#b6f5df 62%,#9f8cff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero h1 .accent{
+  background:linear-gradient(100deg,var(--neon),var(--neon2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .lead{color:#bcc7e4;font-size:15.5px;margin-top:18px;max-width:560px}
+.hero .badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.hero .desc{color:var(--sub);font-size:14px;margin-top:20px;max-width:600px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;max-width:600px}
+.stat{
+  background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;
+}
+.stat b{display:block;font-size:23px;font-weight:800;color:var(--neon);letter-spacing:.5px;line-height:1.2}
+.stat span{font-size:12px;color:var(--sub)}
+.hero-visual{position:relative;min-width:0}
+.hero-visual .frame{
+  border-radius:24px;overflow:hidden;border:1px solid rgba(0,229,160,.22);
+  box-shadow:0 30px 70px rgba(0,0,0,.55), 0 0 60px rgba(0,229,160,.10);
+  position:relative;
+}
+.hero-visual .frame img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-float{
+  position:absolute;left:-14px;bottom:-18px;background:rgba(13,20,42,.94);
+  border:1px solid rgba(0,229,160,.3);border-radius:16px;padding:12px 16px;
+  display:flex;gap:12px;align-items:center;backdrop-filter:blur(8px);
+  box-shadow:0 16px 36px rgba(0,0,0,.5);
+}
+.hero-float .ring{
+  width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+  background:conic-gradient(var(--neon) 0 74%, rgba(255,255,255,.1) 74% 100%);
+}
+.hero-float .ring i{width:30px;height:30px;border-radius:50%;background:#0d1429;display:grid;place-items:center;font-style:normal;font-size:11px;color:var(--neon);font-weight:700}
+.hero-float small{display:block;font-size:11px;color:var(--sub)}
+.hero-float b{font-size:13.5px}
+.hero-tag{
+  position:absolute;top:16px;left:16px;background:rgba(4,10,24,.78);
+  border:1px solid rgba(255,61,127,.4);color:#ff9bbf;font-size:11.5px;font-weight:700;
+  letter-spacing:1px;padding:5px 11px;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* ===== 解析 ===== */
+.analysis-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:36px;align-items:start}
+.analysis .article-block h3{
+  font-size:19px;margin:26px 0 10px;color:#eaf1ff;display:flex;align-items:center;gap:10px;
+}
+.analysis .article-block h3::before{
+  content:"";width:8px;height:8px;border-radius:3px;background:var(--neon);flex:0 0 auto;
+  box-shadow:0 0 12px rgba(0,229,160,.7);
+}
+.analysis .article-block p{color:#b6c1dd;font-size:14.6px}
+.analysis .article-block strong{color:#e9fff6;font-weight:600}
+.side-note{padding:22px;border-radius:var(--radius);background:linear-gradient(180deg,#131c38,#0b1226);border:1px solid var(--line)}
+.side-note h4{font-size:14px;letter-spacing:1.4px;color:var(--neon);margin-bottom:14px}
+.side-note li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13px;color:#b8c3e0}
+.side-note li:last-child{border-bottom:none}
+.side-note b{color:#fff;font-weight:600}
+.side-note .mini{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--sub)}
+
+/* ===== 焦点条目 ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;align-items:start}
+.focus-main{padding:0;overflow:hidden}
+.focus-main .thumb{border-radius:0;aspect-ratio:16/9}
+.focus-main .body{padding:22px 24px 24px}
+.focus-main h3{font-size:21px;margin-bottom:10px}
+.focus-main p{color:var(--sub);font-size:14px;margin-bottom:14px}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:#8a96b8;align-items:center}
+.list-flow{display:grid;gap:14px}
+.list-item{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;
+  padding:16px 18px;border-radius:14px;border:1px solid var(--line);
+  background:linear-gradient(160deg,var(--panel),var(--bg2));transition:.26s;
+}
+.list-item:hover{border-color:rgba(0,229,160,.34);transform:translateX(3px)}
+.list-item .idx{
+  font-size:15px;font-weight:800;color:var(--neon);width:30px;height:30px;border-radius:9px;
+  display:grid;place-items:center;background:rgba(0,229,160,.1);border:1px solid rgba(0,229,160,.24);
+}
+.list-item h4{font-size:15px;margin-bottom:5px}
+.list-item p{font-size:13px;color:var(--sub);margin:0 0 8px}
+
+/* ===== 视频三列 ===== */
+.videos{background:linear-gradient(180deg,transparent,rgba(13,18,38,.7) 30%,transparent)}
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.video-card{display:flex;flex-direction:column;overflow:hidden}
+.video-card .body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.video-card h3{font-size:16px;margin-bottom:8px}
+.video-card p{font-size:13px;color:var(--sub);margin:0 0 12px;flex:1}
+.video-card .foot{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:#8a96b8;border-top:1px solid var(--line);padding-top:12px}
+.act{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.act button{
+  font-size:12px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);
+  color:#c0cbe8;display:inline-flex;align-items:center;gap:5px;transition:.2s;background:rgba(255,255,255,.02);
+}
+.act button:hover{border-color:rgba(0,229,160,.45);color:var(--neon)}
+.act button.liked{background:rgba(0,229,160,.14);color:var(--neon);border-color:rgba(0,229,160,.4)}
+.act button.saved{background:rgba(255,61,127,.14);color:#ff8db3;border-color:rgba(255,61,127,.4)}
+
+/* ===== 专题 ===== */
+.topics-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{padding:22px;position:relative;overflow:hidden}
+.topic::after{
+  content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,229,160,.18),transparent 68%);pointer-events:none;
+}
+.topic .status{font-size:11.5px;color:var(--sub);display:flex;align-items:center;gap:6px;margin-bottom:10px}
+.topic .status i{width:7px;height:7px;border-radius:50%;background:var(--neon);box-shadow:0 0 8px var(--neon);font-style:normal}
+.topic .status.live i{background:var(--pink);box-shadow:0 0 8px var(--pink);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.topic h3{font-size:17.5px;margin-bottom:8px}
+.topic > p{font-size:13px;color:var(--sub);margin-bottom:14px}
+.topic ol li{font-size:13px;color:#a8b3d1;padding:7px 0 7px 16px;border-bottom:1px dashed var(--line);position:relative}
+.topic ol li:last-child{border-bottom:none}
+.topic ol li::before{content:"·";position:absolute;left:2px;color:var(--neon);font-weight:900}
+
+/* ===== 作者双列简介 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;padding:20px;align-items:start}
+.avatar{
+  width:58px;height:58px;border-radius:16px;display:grid;place-items:center;
+  font-weight:800;font-size:20px;color:#06101f;flex:0 0 auto;
+}
+.av-1{background:linear-gradient(140deg,#00e5a0,#38e8ff)}
+.av-2{background:linear-gradient(140deg,#ff3d7f,#8a6bff);color:#fff}
+.av-3{background:linear-gradient(140deg,#ffc857,#ff8a4a)}
+.av-4{background:linear-gradient(140deg,#8a6bff,#38b6ff);color:#fff}
+.av-5{background:linear-gradient(140deg,#38e8ff,#00e5a0)}
+.av-6{background:linear-gradient(140deg,#ff8db3,#ffc857)}
+.author-card h3{font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-card .role{font-size:12px;color:var(--sub);margin:4px 0 8px}
+.author-card p{font-size:13px;color:#b1bcd9;margin:0 0 10px}
+.author-nums{display:flex;gap:16px;font-size:12px;color:var(--sub);flex-wrap:wrap}
+.author-nums b{color:var(--neon);font-weight:700}
+.link-mini{font-size:12.5px;color:var(--neon2);border-bottom:1px dashed rgba(56,232,255,.4);transition:.2s}
+.link-mini:hover{color:var(--neon)}
+
+/* ===== 评论双列 ===== */
+.comments-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmt{padding:18px 20px}
+.cmt .who{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.cmt .who .dot{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;color:#06101f}
+.cmt .who b{font-size:13.5px}
+.cmt .who small{color:var(--sub);font-size:11.5px;display:block}
+.cmt p{font-size:13.5px;color:#b6c1dd;margin:0 0 10px}
+.cmt .stars{font-size:12px;color:var(--amber);letter-spacing:2px}
+
+/* ===== FAQ ===== */
+.faq-wrap{display:grid;gap:12px;max-width:900px;margin:0 auto}
+details.faq{
+  border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,var(--panel),var(--bg2));
+  padding:0 20px;transition:.24s;
+}
+details.faq[open]{border-color:rgba(0,229,160,.35);box-shadow:0 12px 30px rgba(0,0,0,.3)}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:16px 0;font-size:15px;font-weight:600;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";color:var(--neon);font-size:20px;font-weight:400;line-height:1;transition:.24s;
+}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{font-size:13.5px;color:var(--sub);padding:0 0 16px;margin:0}
+
+/* ===== 动态 + 合作 ===== */
+.dyn-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:start}
+.timeline{display:grid;gap:0}
+.tl-item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;padding-bottom:22px;position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:103px;top:20px;bottom:0;width:1px;background:var(--line);
+}
+.tl-item:last-child::before{display:none}
+.tl-item time{font-size:12px;color:var(--neon);font-weight:600;padding-top:2px}
+.tl-item h4{font-size:15px;margin-bottom:5px;position:relative}
+.tl-item h4::before{
+  content:"";position:absolute;left:-21px;top:7px;width:7px;height:7px;border-radius:50%;
+  background:var(--neon);box-shadow:0 0 10px var(--neon);
+}
+.tl-item p{font-size:13px;color:var(--sub);margin:0}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.partner{
+  display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;
+  border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:13.5px;color:#c6d0ea;
+  transition:.24s;
+}
+.partner:hover{border-color:rgba(0,229,160,.35);color:var(--neon)}
+.partner .sq{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-size:12px;font-weight:800;color:#06101f;flex:0 0 auto}
+
+/* ===== CTA 投稿 ===== */
+.cta-band{
+  border-radius:24px;padding:38px;border:1px solid rgba(0,229,160,.28);
+  background:
+    radial-gradient(600px 240px at 88% -30%, rgba(0,229,160,.22), transparent 70%),
+    linear-gradient(140deg,#111a35,#0b1226);
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px;align-items:center;
+}
+.cta-band h2{font-size:25px;margin-bottom:8px}
+.cta-band p{color:var(--sub);font-size:14px;margin:0;max-width:560px}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ===== 页脚 ===== */
+footer.site{
+  margin-top:30px;border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(10,15,32,.4),#060a15);
+  padding:52px 0 30px;
+}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:34px}
+.foot-brand p{font-size:13px;color:var(--sub);margin:14px 0 0;max-width:340px}
+.foot-col h4{font-size:13px;letter-spacing:1.6px;color:#dbe4f7;margin-bottom:14px}
+.foot-col a,.foot-col span{display:block;font-size:13px;color:var(--sub);padding:5px 0;transition:.2s}
+.foot-col a:hover{color:var(--neon)}
+.foot-bottom{
+  margin-top:36px;padding-top:22px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#7d89aa;
+}
+
+/* ===== 弹层 / toast ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(3,6,16,.72);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:120;padding:24px;
+}
+.modal-mask.on{display:grid}
+.modal{
+  width:100%;max-width:480px;background:linear-gradient(170deg,#141d3a,#0b1226);
+  border:1px solid rgba(0,229,160,.26);border-radius:20px;padding:26px;
+  box-shadow:0 30px 80px rgba(0,0,0,.6);animation:pop .24s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}}
+.modal h3{font-size:18px;margin-bottom:8px}
+.modal p{font-size:13.5px;color:var(--sub)}
+.modal .field{margin-top:14px}
+.modal label{font-size:12.5px;color:#a7b3d2;display:block;margin-bottom:6px}
+.modal input,.modal textarea,.modal select{
+  width:100%;background:#0a1124;border:1px solid var(--line);border-radius:10px;
+  padding:10px 12px;color:var(--txt);font-size:13.5px;outline:none;font-family:inherit;
+}
+.modal input:focus,.modal textarea:focus{border-color:rgba(0,229,160,.5)}
+.modal .modal-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:#12203d;border:1px solid rgba(0,229,160,.4);color:#d9f7ec;
+  padding:11px 20px;border-radius:999px;font-size:13.5px;z-index:140;
+  opacity:0;transition:.3s;pointer-events:none;box-shadow:0 14px 36px rgba(0,0,0,.5);
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:24px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--neon),var(--neon2));color:#04160f;
+  display:grid;place-items:center;z-index:100;opacity:0;pointer-events:none;transition:.3s;
+  box-shadow:0 12px 30px rgba(0,229,160,.3);font-weight:800;
+}
+.to-top.on{opacity:1;pointer-events:auto}
+.to-top svg{width:18px;height:18px;fill:#04160f}
+
+/* ===== 响应 ===== */
+@media (max-width:1060px){
+  nav.main{display:none}
+  nav.main.open{
+    display:flex;position:absolute;top:calc(var(--notice-h) + var(--head-h));left:0;right:0;
+    flex-direction:column;background:rgba(9,13,29,.98);border-bottom:1px solid var(--line);
+    padding:14px 24px;gap:4px;z-index:85;max-height:calc(100vh - 160px);overflow:auto;
+  }
+  .burger{display:grid}
+  .search{width:190px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:34px}
+  .analysis-grid{grid-template-columns:minmax(0,1fr)}
+  .video-grid,.topics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dyn-grid{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .wrap{padding:0 16px}
+  section{padding:48px 0}
+  .search{display:none}
+  .hero h1{font-size:clamp(26px,7.4vw,36px)}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .stat{padding:11px 12px}
+  .stat b{font-size:18px}
+  .focus-grid{grid-template-columns:minmax(0,1fr)}
+  .video-grid,.topics-grid,.author-grid,.comments-grid{grid-template-columns:minmax(0,1fr)}
+  .cta-band{grid-template-columns:minmax(0,1fr);padding:26px}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-float{left:8px;bottom:-14px;padding:10px 12px}
+  .announce{font-size:12px}
+  .tl-item{grid-template-columns:78px minmax(0,1fr)}
+  .tl-item::before{left:85px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-top">
+  <div class="announce" id="noticeBar">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="roll" role="marquee" aria-label="平台公告">
+        <b>11月27日</b> AI短剧官方网站 更新：《霓虹来信》第9集全网上线；<b>「AI剧本实验室」</b>公开课 12-03 20:00 开放报名 · <a href="#notice-detail">查看详情</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="光幕AI短剧 官方网站首页">
+        <span class="mark">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 8l14 8-14 8z" fill="#04160f"/></svg>
+        </span>
+        <span class="txt">光幕AI短剧<small>GUANGMU ORIGINAL</small></span>
+      </a>
+
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <a href="#videos">剧场</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#analysis">行业解析</a>
+        <a href="#comments">口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+
+      <div class="head-tools">
+        <form class="search" id="searchForm" role="search" onsubmit="return false;">
+          <input id="searchInput" type="search" placeholder="搜索AI短剧 / 创作者 / 标签" aria-label="站内搜索">
+          <button type="submit" id="searchBtn">搜索</button>
+        </form>
+        <button class="btn btn-primary" id="openSubmit" style="padding:8px 16px;font-size:13px;">投稿</button>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="search-msg" id="searchMsg" role="status" aria-live="polite"></div>
+</div>
+
+<main id="top">
+
+  <!-- S2 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">AI短剧 · 官方网站</span>
+          <h1 id="heroTitle">AI短剧<span class="accent">免费版在线观看</span><br>官方高清剧场</h1>
+          <div class="badge-row">
+            <span class="chip">免费观看</span>
+            <span class="chip violet">原创正版</span>
+            <span class="chip amber">高清1080P</span>
+            <span class="chip pink">每日更新</span>
+          </div>
+          <p class="lead">光幕AI短剧是面向AI影像创作的垂直视频品牌平台，专注AI短剧免费版在线观看与原创精品内容出品，为创作者、观众与品牌方搭建高品质内容生态。</p>
+          <p class="desc">作为深耕AI短剧这一垂直领域的企业，我们以「正版、高清、可看、可参与」为原则持续运营：签约创作者团队自制剧集，开放社区投稿通道，建立剧本质检与画面修复标准，让AI短剧真正成为值得信赖的日常娱乐选择。这里是光幕AI短剧官方网站，你可以免费观看全部正片，也可以上传自己的作品加入内容生态。</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#videos">免费观看正片</a>
+            <a class="btn btn-ghost" href="#authors">认识创作者</a>
+            <button class="btn btn-ghost" id="openReport">反馈与举报</button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat"><b data-count="1860">0</b><span>在架AI短剧集数</span></div>
+            <div class="stat"><b data-count="243">0</b><span>签约创作者</span></div>
+            <div class="stat"><b data-count="98">0</b><span>用户好评率 %</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="frame">
+            <span class="hero-tag">本周主推 · 独播</span>
+            <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230a1030'/%3E%3Cstop offset='.55' stop-color='%231b2358'/%3E%3Cstop offset='1' stop-color='%23042a2a'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%2300e5a0' stop-opacity='.9'/%3E%3Cstop offset='1' stop-color='%2338e8ff' stop-opacity='.2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23g1)'/%3E%3Ccircle cx='620' cy='140' r='150' fill='%238a6bff' opacity='.22'/%3E%3Ccircle cx='640' cy='140' r='86' fill='%23ff3d7f' opacity='.28'/%3E%3Cpath d='M0 380 L200 300 L360 350 L520 268 L680 320 L800 262 L800 500 L0 500 Z' fill='%23071225'/%3E%3Cpath d='M0 380 L200 300 L360 350 L520 268 L680 320 L800 262' fill='none' stroke='url(%23g2)' stroke-width='3'/%3E%3Cg fill='%23e8fff8' opacity='.85'%3E%3Crect x='120' y='150' width='150' height='96' rx='10'/%3E%3Crect x='300' y='108' width='120' height='138' rx='10' opacity='.7'/%3E%3C/g%3E%3Cg stroke='%2300e5a0' stroke-width='2' opacity='.6'%3E%3Cpath d='M120 300 h180'/%3E%3Cpath d='M120 320 h120'/%3E%3Cpath d='M340 300 h150'/%3E%3C/g%3E%3Ctext x='122' y='205' font-family='sans-serif' font-size='26' fill='%23071225' font-weight='bold'%3ENEO%3C/text%3E%3Ctext x='122' y='232' font-family='sans-serif' font-size='14' fill='%23071225'%3ELETTER%3C/text%3E%3C/svg%3E" width="800" height="500" alt="AI短剧《霓虹来信》第9集主视觉海报，冷色霓虹与城市天际线构图">
+          </div>
+          <div class="hero-float">
+            <span class="ring"><i>9集</i></span>
+            <div>
+              <b>《霓虹来信》完结篇</b>
+              <small>AI生成 · 原创剧本 · 免费观看</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点 -->
+  <section id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">焦点推荐</span>
+          <h2 class="sec-title" id="focusTitle">本周<em>AI短剧</em>免费版在线观看焦点</h2>
+          <p>由编辑与社区共同投票选出的重点内容，覆盖情感、悬疑、都市与实验影像四类题材，全部支持高清正版观看。</p>
+        </div>
+        <a class="btn btn-ghost" href="#videos">进入剧场</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="card focus-main">
+          <div class="thumb">
+            <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='f1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff3d7f'/%3E%3Cstop offset='1' stop-color='%238a6bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='%23140f2c'/%3E%3Ccircle cx='250' cy='240' r='170' fill='url(%23f1)' opacity='.32'/%3E%3Ccircle cx='560' cy='160' r='110' fill='%23ffc857' opacity='.22'/%3E%3Cg fill='none' stroke='%23ff9bbf' stroke-width='2'%3E%3Cpath d='M120 330 q120 -140 240 0 t240 0'/%3E%3Cpath d='M120 360 q120 -140 240 0 t240 0' opacity='.4'/%3E%3C/g%3E%3Cg fill='%23fff' opacity='.9'%3E%3Ccircle cx='250' cy='240' r='34'/%3E%3Crect x='238' y='274' width='24' height='80' rx='11'/%3E%3C/g%3E%3Cg fill='%23fff' opacity='.55'%3E%3Ccircle cx='560' cy='160' r='22'/%3E%3Crect x='550' y='182' width='20' height='64' rx='9'/%3E%3C/g%3E%3C/svg%3E" width="800" height="450" alt="AI短剧《把她留在第七帧》重点推荐封面，粉紫色调人物剪影">
+            <div class="play"><span class="play-dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></span></div>
+          </div>
+          <div class="body">
+            <div class="badge-row" style="margin-bottom:12px">
+              <span class="chip">编辑精选</span>
+              <span class="chip violet">情感悬疑</span>
+              <span class="chip amber">12集完结</span>
+            </div>
+            <h3>把她留在第七帧</h3>
+            <p>一名修片师发现老照片里总多出一个人影。全剧12集，由AI完成分镜、构图与配音，剧本经三轮人工打磨。第7帧的伏笔在第11集回收，是今年AI短剧里少见的完整叙事闭环。</p>
+            <div class="meta-row">
+              <span>导演 · 沈照</span>
+              <span>播放 218.6万</span>
+              <span>好评 97%</span>
+              <span>更新至 12 集</span>
+            </div>
+            <div class="act">
+              <button class="js-like" data-n="12840">♡ <span>1.2万</span></button>
+              <button class="js-save">☆ 收藏</button>
+              <button class="js-copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="list-flow">
+          <article class="list-item">
+            <span class="idx">01</span>
+            <div>
+              <h4>末班地铁的第十四分钟</h4>
+              <p>都市奇幻短剧。每晚同一分钟，车厢里会多出一位乘客。AI生成的车厢光影与实时运镜是国内同品类里辨识度最高的一组。</p>
+              <div class="badge-row">
+                <span class="chip violet">都市奇幻</span>
+                <span class="chip">8集</span>
+                <span class="chip amber">口碑 9.4</span>
+              </div>
+            </div>
+          </article>
+          <article class="list-item">
+            <span class="idx">02</span>
+            <div>
+              <h4>外婆的对话框</h4>
+              <p>情感短片集，每集6分钟。以家庭群聊为叙事载体，讲三代人的沟通方式差异，被用户评价为「最能代表AI短剧温度的一部」。</p>
+              <div class="badge-row">
+                <span class="chip pink">治愈</span>
+                <span class="chip">6集</span>
+                <span class="chip amber">播放 143.2万</span>
+              </div>
+            </div>
+          </article>
+          <article class="list-item">
+            <span class="idx">03</span>
+            <div>
+              <h4>无声证词</h4>
+              <p>实验性悬疑短剧，全片无对白，依靠AI声场与字幕推进。适合作为创作者研究AI音画协同的参考样本，附导演拆解视频。</p>
+              <div class="badge-row">
+                <span class="chip violet">无对白</span>
+                <span class="chip">5集</span>
+                <span class="chip">新人榜第2</span>
+              </div>
+            </div>
+          </article>
+          <article class="list-item">
+            <span class="idx">04</span>
+            <div>
+              <h4>三十七度甜</h4>
+              <p>轻喜剧短剧，讲社区面包店的十年。色彩与食物质感是这部作品的招牌，附有完整的AI烘焙场景生成参数公开说明。</p>
+              <div class="badge-row">
+                <span class="chip amber">轻喜剧</span>
+                <span class="chip">10集</span>
+                <span class="chip">播放 96.8万</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 视频三列 -->
+  <section id="videos" class="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">剧场 · 免费版</span>
+          <h2 class="sec-title" id="videosTitle">AI短剧<em>免费版在线观看</em>精选</h2>
+          <p>全部正片免费播放，支持高清与字幕切换。以下为本期六部主推作品，含标签、数据与创作者信息。</p>
+        </div>
+        <div class="badge-row">
+          <span class="chip">全部免费</span>
+          <span class="chip violet">正版授权</span>
+        </div>
+      </div>
+
+      <div class="video-grid">
+        <article class="card video-card">
+          <div class="thumb">
+            <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23081622'/%3E%3Cg stroke='%2338e8ff' stroke-width='1.5' opacity='.5'%3E%3Cpath d='M0 300 L120 210 L240 260 L360 170 L480 232 L640 150'/%3E%3Cpath d='M0 330 L120 250 L240 300 L360 210 L480 272 L640 190' opacity='.4'/%3E%3C/g%3E%3Crect x='250' y='90' width='140' height='180' rx='14' fill='%2300e5a0' opacity='.2'/%3E%3Crect x='270' y='120' width='100' height='120' rx='8' fill='%230b1024'/%3E%3Ccircle cx='320' cy='80' r='26' fill='%23ffc857' opacity='.8'/%3E%3C/svg%3E" width="640" height="360" alt="AI短剧《深海来信》封面，青色深潜数据线构图">
+            <div class="play"><span class="play-dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></span></div>
+          </div>
+          <div class="body">
+            <h3>深海来信</h3>
+            <p>海洋研究站的两个人，靠一封封延迟七天到达的邮件交流。科幻外壳下的情感剧，深海场景全部由AI生成。</p>
+            <div class="badge-row"><span class="chip">科幻</span><span class="chip violet">9集</span></div>
+            <div class="act">
+              <button class="js-like" data-n="7620">♡ <span>7620</span></button>
+              <button class="js-save">☆ 收藏</button>
+            </div>
+            <div class="foot"><span>程野</span><span>播放 82.4万</span></div>
+          </div>
+        </article>
+
+        <article class="card video-card">
+          <div class="thumb">
+            <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%231a1024'/%3E%3Ccircle cx='430' cy='150' r='120' fill='%23ff3d7f' opacity='.3'/%3E%3Ccircle cx='200' cy='210' r='90' fill='%23ffc857' opacity='.28'/%3E%3Cg fill='%23fff' opacity='.75'%3E%3Crect x='150' y='150' width='90' height='60' rx='6'/%3E%3Crect x='270' y='120' width='70' height='90' rx='6' opacity='.6'/%3E%3C/g%3E%3Cpath d='M0 300 h640' stroke='%23ff9bbf' stroke-width='2' opacity='.6'/%3E%3Cpath d='M0 316 h640' stroke='%23ff9bbf' stroke-width='1' opacity='.3'/%3E%3C/svg%3E" width="640" height="360" alt="AI短剧《午夜照相馆》封面，暖粉对撞的胶片暗房构图">
+            <div class="play"><span class="play-dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></span></div>
+          </div>
+          <div class="body">
+            <h3>午夜照相馆</h3>
+            <p>胶片质感的怀旧短剧，一间只在午夜营业的照相馆，替人拍下「最想留住的一天」。AI还原了九十年代街景。</p>
+            <div class="badge-row"><span class="chip amber">怀旧</span><span class="chip">7集</span></div>
+            <div class="act">
+              <button class="js-like" data-n="5940">♡ <span>5940</span></button>
+              <button class="js-save">☆ 收藏</button>
+            </div>
+            <div class="foot"><span>苏晚照</span><span>播放 61.7万</span></div>
+          </div>
+        </article>
+
+        <article class="card video-card">
+          <div class="thumb">
+            <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23071214'/%3E%3Cg stroke='%2300e5a0' stroke-width='2' fill='none'%3E%3Crect x='60' y='70' width='200' height='130' rx='8'/%3E%3Crect x='300' y='130' width='260' height='150' rx='8'/%3E%3C/g%3E%3Cg fill='%2338e8ff' opacity='.65'%3E%3Ccircle cx='160' cy='135' r='30'/%3E%3Crect x='380' y='180' width='120' height='16' rx='8'/%3E%3Crect x='380' y='208' width='80' height='12' rx='6'/%3E%3C/g%3E%3Cpath d='M0 320 h640' stroke='%2300e5a0' stroke-width='2' opacity='.4'/%3E%3C/svg%3E" width="640" height="360" alt="AI短剧《代码恋人》封面，绿色终端与双屏界面构图">
+            <div class="play"><span class="play-dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></span></div>
+          </div>
+          <div class="body">
+            <h3>代码恋人</h3>
+            <p>程序员与自建模型之间的相处日常。轻科幻喜剧，台词密度高，被社区称为「最适合二刷找彩蛋的AI短剧」。</p>
+            <div class="badge-row"><span class="chip">轻喜剧</span><span class="chip violet">11集</span></div>
+            <div class="act">
+              <button class="js-like" data-n="9180">♡ <span>9180</span></button>
+              <button class="js-save">☆ 收藏</button>
+            </div>
+            <div class="foot"><span>陈述</span><span>播放 104.3万</span></div>
+          </div>
+        </article>
+
+        <article class="card video-card">
+          <div class="thumb">
+            <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23142030'/%3E%3Cg fill='%23e8ecf8' opacity='.12'%3E%3Ccircle cx='120' cy='90' r='60'/%3E%3Ccircle cx='520' cy='280' r='80'/%3E%3C/g%3E%3Cpath d='M0 260 q160 -110 320 0 t320 0 v100 H0 Z' fill='%238a6bff' opacity='.35'/%3E%3Cpath d='M0 260 q160 -110 320 0 t320 0' fill='none' stroke='%23b4a1ff' stroke-width='3'/%3E%3Cg fill='%23fff' opacity='.85'%3E%3Crect x='300' y='86' width='44' height='64' rx='20'/%3E%3C/svg%3E" width="640" height="360" alt="AI短剧《山那边的信号》封面，紫色山形与信号塔剪影">
+            <div class="play"><span class="play-dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></span></div>
+          </div>
+          <div class="body">
+            <h3>山那边的信号</h3>
+            <p>支教老师与山里孩子的故事，取材真实公益项目。作品收益部分用于乡村影像教室，是平台社会责任项目之一。</p>
+            <div class="badge-row"><span class="chip pink">公益</span><span class="chip">6集</span></div>
+            <div class="act">
+              <button class="js-like" data-n="6820">♡ <span>6820</span></button>
+              <button class="js-save">☆ 收藏</button>
+            </div>
+            <div class="foot"><span>林知远</span><span>播放 73.5万</span></div>
+          </div>
+        </article>
+
+        <article class="card video-card">
+          <div class="thumb">
+            <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%231b1508'/%3E%3Ccircle cx='320' cy='180' r='120' fill='%23ffc857' opacity='.22'/%3E%3Cg fill='%23ffc857' opacity='.9'%3E%3Crect x='140' y='150' width='70' height='70' rx='10'/%3E%3Crect x='230' y='120' width='70' height='100' rx='10' opacity='.7'/%3E%3Crect x='320' y='150' width='70' height='70' rx='10' opacity='.55'/%3E%3Crect x='410' y='170' width='70' height='50' rx='10' opacity='.4'/%3E%3C/g%3E%3Cpath d='M0 300 h640' stroke='%23ffc857' stroke-width='2' opacity='.45'/%3E%3C/svg%3E" width="640" height="360" alt="AI短剧《面包店三点半》封面，琥珀色面包与橱窗构图">
+            <div class="play"><span class="play-dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></span></div>
+          </div>
+          <div class="body">
+            <h3>面包店三点半</h3>
+            <p>社区小店的日常记录式短剧，每集一个顾客的故事。食物特写镜头由AI分层渲染，细节真实到能看见糖霜颗粒。</p>
+            <div class="badge-row"><span class="chip amber">治愈</span><span class="chip">13集</span></div>
+            <div class="act">
+              <button class="js-like" data-n="8360">♡ <span>8360</span></button>
+              <button class="js-save">☆ 收藏</button>
+            </div>
+            <div class="foot"><span>周予安</span><span>播放 91.2万</span></div>
+          </div>
+        </article>
+
+        <article class="card video-card">
+          <div class="thumb">
+            <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%230c0f1f'/%3E%3Cg stroke='%23ff3d7f' stroke-width='2' fill='none' opacity='.8'%3E%3Ccircle cx='320' cy='180' r='100'/%3E%3Ccircle cx='320' cy='180' r='66'/%3E%3Ccircle cx='320' cy='180' r='32'/%3E%3C/g%3E%3Cg stroke='%2338e8ff' stroke-width='1.5' opacity='.5'%3E%3Cpath d='M0 180 h200'/%3E%3Cpath d='M440 180 h200'/%3E%3Cpath d='M320 0 v70'/%3E%3Cpath d='M320 290 v70'/%3E%3C/g%3E%3C/svg%3E" width="640" height="360" alt="AI短剧《回声实验》封面，红色同心圆与青色刻度线">
+            <div class="play"><span class="play-dot"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></span></div>
+          </div>
+          <div class="body">
+            <h3>回声实验</h3>
+            <p>实验影像短剧，每集围绕一种「声音」展开。无固定主角，适合作为创作者的视听练习范本，附分镜工程文件下载。</p>
+            <div class="badge-row"><span class="chip violet">实验</span><span class="chip">4集</span></div>
+            <div class="act">
+              <button class="js-like" data-n="4120">♡ <span>4120</span></button>
+              <button class="js-save">☆ 收藏</button>
+            </div>
+            <div class="foot"><span>程野 · 沈照</span><span>播放 38.6万</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M4 专题 -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">专题企划</span>
+          <h2 class="sec-title" id="topicsTitle">AI短剧<em>精品内容</em>专题企划</h2>
+          <p>由平台编辑策划的长期企划，覆盖题材实验、创作方法与品牌故事三条线，持续更新中。</p>
+        </div>
+      </div>
+
+      <div class="topics-grid">
+        <article class="card topic">
+          <div class="status live"><i></i> 连载中 · 第 3 期</div>
+          <h3>七日成片计划</h3>
+          <p>邀请六位创作者用七天完成一部AI短剧，从剧本、分镜到成片全程公开，公开课同步直播。</p>
+          <ol>
+            <li>第1期：如何写一个能被AI拍出来的剧本</li>
+            <li>第2期：角色一致性与镜头语言控制</li>
+            <li>第3期：声音设计与情绪节奏（更新中）</li>
+          </ol>
+        </article>
+
+        <article class="card topic">
+          <div class="status"><i></i> 已完结 · 共 5 期</div>
+          <h3>AI镜头背后</h3>
+          <p>拆解平台口碑最高的五部AI短剧，逐帧分析构图、光影与叙事取舍，适合进阶创作者。</p>
+          <ol>
+            <li>《把她留在第七帧》的伏笔铺设</li>
+            <li>《无声证词》如何用声音替代对白</li>
+            <li>《午夜照相馆》的胶片色还原路径</li>
+          </ol>
+        </article>
+
+        <article class="card topic">
+          <div class="status live"><i></i> 长期企划 · 报名中</div>
+          <h3>山野影像公益季</h3>
+          <p>平台社会责任项目，联合公益机构为乡村学校开设影像课，优秀作品将在官网首页推荐。</p>
+          <ol>
+            <li>报名通道开放：12月1日—12月20日</li>
+            <li>创作者志愿讲师招募 12 名</li>
+            <li>公益短片合集将于春季上线</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M15 关键词深度解析 -->
+  <section id="analysis" class="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">深度解析</span>
+          <h2 class="sec-title" id="analysisTitle">关于<em>AI短剧免费版在线观看</em>的完整解读</h2>
+          <p>为什么「免费」与「正版」可以并存？AI短剧的内容品质如何保障？这一节从平台实践出发，给出一份可核对的说明。</p>
+        </div>
+      </div>
+
+      <div class="analysis-grid">
+        <div class="article-block">
+          <h3>一、AI短剧免费版在线观看到底是什么</h3>
+          <p>AI短剧免费版在线观看，指的是观众无需付费、无需跳转第三方站点，即可在品牌官方网站直接播放的AI生成短剧内容。这里的「免费」并不是低配或片段，而是指正片完整、画质达到高清标准、可在线播放的正式版本。光幕AI短剧自建内容库与播放服务，全部剧集在官方平台免费开放，采用统一的清晰度标准与字幕规范，观众打开页面即可观看，不需要注册会员，也不设观看时长限制。</p>
+          <p>很多用户在搜索时会同时看到「免费版」与「完整版」两个说法，实际上二者指向同一种内容形态：完整剧集、无水印遮挡、保留片头片尾与创作者署名。平台之所以坚持免费策略，是因为AI短剧仍处于内容生态的早期阶段，观众对AI影像的接受度、对叙事完整度的信任，需要靠大量可看、可讨论的作品来积累。作为一家持续运营的垂直领域平台，我们更看重口碑与创作者成长，而不是单集付费带来的短期收入。</p>
+          <p>需要说明的是，免费不等于无版权。平台与每一位签约创作者都签署了授权协议，AI生成过程中的剧本、分镜、配音与后期由创作者与平台共同完成，成片权利归属清晰。观众可以免费观看，也可以在社交平台分享官方页面链接，但不得二次剪辑分发或用于商业用途。这种「免费观看 + 正版授权」的组合，是目前AI短剧行业里更能保护创作者、也更值得信赖的做法。</p>
+
+          <h3>二、AI短剧的内容品质是怎么被保障的</h3>
+          <p>AI短剧最容易出问题的地方有三个：角色在不同镜头里「变脸」、叙事节奏被炫技画面打散、以及声音与画面对不上。平台的做法是把这三件事拆成可检查的工序。第一步是剧本关口，所有投稿剧本必须通过叙事完整性审核，要求有明确的开端、转折与收束，单纯依靠视觉奇观的脚本会被退回修改。第二步是角色一致性检查，要求创作者提交角色设定卡，包括面部特征、服装与常用机位，成片需逐集比对。第三步是声画对齐，配音、环境音与字幕必须经过一次完整通看，避免出现口型与台词错位。</p>
+          <p>在这些基础工序之外，平台还建立了内容分级与口碑机制。每部作品上线后，观众可以对「叙事完整度」「画面稳定性」「声音表现」三个维度分别打分，评分会进入月度榜单，并影响后续的首页推荐位。对评分持续偏低的创作者，平台会安排编辑一对一复盘，而不是直接下架处理。我们相信品质是迭代出来的，一个包容的社区氛围比严苛的淘汰机制更能培养长期创作者。这也是平台「用户至上、匠心打磨」原则的具体落地方式。</p>
+          <p>画质方面，平台对正片统一提供高清输出，重点剧集额外提供更高码率版本。针对AI生成画面中常见的噪点与轻微抖动，平台在后期环节做了统一的稳定化处理，但不会过度磨皮，以免损失影像质感。观众在播放器里可以自由切换清晰度，网络条件有限时会自动降级，保证观看连续性。</p>
+
+          <h3>三、创作者如何在平台获得成长与回报</h3>
+          <p>平台目前有 243 位签约创作者，其中超过六成是从社区投稿起步的。投稿通道常年开放，创作者上传作品后，编辑会在三个工作日内给出反馈，包括是否推荐、需要修改的地方以及可能的专题合作机会。通过初审的作品会进入新人榜，获得首页曝光；连续两期进入新人榜前列的创作者，可以申请签约，获得创作扶持金、算力补贴与联合出品机会。这条路径是公开的，标准写在帮助中心里，任何人都可以核对。</p>
+          <p>回报结构上，平台采用「扶持金 + 播放分成 + 专题合作」的组合。免费观看并不意味着创作者没有收入，播放分成按有效观看时长结算，专题合作则按项目制付费。平台还会定期举办创作比赛与主题挑战，优秀作品除了奖金之外，会获得官方发布的推荐资源。去年举办的「七日成片计划」中，有四位新人创作者因此获得签约机会，其中一位的作品后来进入了年度口碑榜前十。</p>
+          <p>对于刚接触AI短剧的创作者，平台建议从 3 至 5 分钟的单集作品开始，先解决「讲清楚一个故事」的问题，再考虑视觉复杂度。官网的创作灵感区提供了剧本模板、分镜表和常用提示词结构，这些工具不追求炫技，只解决实际流程问题。我们希望这个内容生态是多元而包容的：既有实验影像，也有家庭情感；既有成熟团队，也有第一次拿起AI工具的新人。只有让不同声音都能被看见，AI短剧这个品类才可能真正成长起来。</p>
+
+          <h3>四、如何在官网安全、顺畅地观看</h3>
+          <p>观看路径非常简单：从首页进入剧场，选择想看的作品，点击封面即可播放。所有正片都在官方站点内播放，不需要下载额外软件，也不需要填写任何个人信息。如果遇到播放卡顿，可以先检查网络，再尝试切换清晰度；如果画面与字幕不同步，页面右下角提供反馈入口，技术团队会按批次修复。平台承诺不投放影响观看的强制广告，也不在播放器中插入跳转链接。</p>
+          <p>对于家长用户，平台在帮助中心提供了内容提示说明，标注了每部作品的题材与适龄建议。AI短剧题材多元，涉及悬疑、情感、科幻等不同类型，家长可以据此选择。平台也欢迎用户通过举报入口反馈不适宜内容，审核团队会在一至两个工作日内处理并回复。我们希望官网不只是一个播放页面，而是一个真实、温暖、可以放心停留的社区入口。</p>
+        </div>
+
+        <aside class="side-note" aria-label="平台数据摘要">
+          <h4>平台数据摘要</h4>
+          <ul>
+            <li><span>在架剧集</span><b>1860 集</b></li>
+            <li><span>签约创作者</span><b>243 位</b></li>
+            <li><span>月度有效观看</span><b>1260 万次</b></li>
+            <li><span>用户好评率</span><b>98%</b></li>
+            <li><span>专题企划</span><b>17 个</b></li>
+            <li><span>内容审核时效</span><b>≤ 2 个工作日</b></li>
+          </ul>
+          <div class="mini">数据统计截至 2026 年 11 月，由平台内容运营中心每月更新，可在企业动态中查看历史记录。</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- M5 作者 -->
+  <section id="authors" aria-labelledby="authorsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">创作者矩阵</span>
+          <h2 class="sec-title" id="authorsTitle">AI短剧<em>创作者</em>与他们的作品</h2>
+          <p>平台签约创作者名录，按擅长领域排列。点击可查看作者档案与全部作品。</p>
+        </div>
+      </div>
+
+      <div class="author-grid">
+        <article class="card author-card">
+          <div class="avatar av-1">沈</div>
+          <div>
+            <h3>沈照 <span class="chip">签约导演</span></h3>
+            <div class="role">擅长：情感悬疑 · 叙事结构</div>
+            <p>前广告分镜师，2023年开始用AI做短剧。习惯先写完整剧本再生成画面，作品节奏克制，擅长在有限场景里埋线索。《把她留在第七帧》为其代表作，另有实验短片若干。</p>
+            <div class="author-nums"><span>作品 <b>28</b></span><span>粉丝 <b>16.4万</b></span><span>口碑 <b>9.6</b></span></div>
+            <p style="margin-top:10px"><button class="link-mini js-author" data-name="沈照" data-field="情感悬疑 · 叙事结构" data-works="28" data-fans="16.4万">查看作者档案</button></p>
+          </div>
+        </article>
+
+        <article class="card author-card">
+          <div class="avatar av-2">苏</div>
+          <div>
+            <h3>苏晚照 <span class="chip violet">视觉作者</span></h3>
+            <div class="role">擅长：复古影像 · 色彩还原</div>
+            <p>主攻胶片质感生成，对九十年代街景、老式招牌与室内光线有系统研究。她公开的「胶片色配方」被大量创作者引用，是平台视觉类内容里影响力较高的一位。</p>
+            <div class="author-nums"><span>作品 <b>19</b></span><span>粉丝 <b>11.7万</b></span><span>口碑 <b>9.4</b></span></div>
+            <p style="margin-top:10px"><button class="link-mini js-author" data-name="苏晚照" data-field="复古影像 · 色彩还原" data-works="19" data-fans="11.7万">查看作者档案</button></p>
+          </div>
+        </article>
+
+        <article class="card author-card">
+          <div class="avatar av-3">陈</div>
+          <div>
+            <h3>陈述 <span class="chip amber">编剧 · 导演</span></h3>
+            <div class="role">擅长：轻喜剧 · 台词节奏</div>
+            <p>写惯了舞台剧，转做AI短剧后把台词密度带进了这个品类。《代码恋人》里平均每分钟有六句有效对白，节奏明快，是平台里少有能做「二刷找彩蛋」的喜剧作者。</p>
+            <div class="author-nums"><span>作品 <b>34</b></span><span>粉丝 <b>21.2万</b></span><span>口碑 <b>9.3</b></span></div>
+            <p style="margin-top:10px"><button class="link-mini js-author" data-name="陈述" data-field="轻喜剧 · 台词节奏" data-works="34" data-fans="21.2万">查看作者档案</button></p>
+          </div>
+        </article>
+
+        <article class="card author-card">
+          <div class="avatar av-4">程</div>
+          <div>
+            <h3>程野 <span class="chip violet">技术向作者</span></h3>
+            <div class="role">擅长：科幻场景 · 声音设计</div>
+            <p>工程师出身，擅长用参数控制画面稳定性，作品以科幻与实验影像为主。他为平台贡献了多份公开的工程模板，帮助新人解决声画同步与镜头一致性问题。</p>
+            <div class="author-nums"><span>作品 <b>22</b></span><span>粉丝 <b>9.8万</b></span><span>口碑 <b>9.1</b></span></div>
+            <p style="margin-top:10px"><button class="link-mini js-author" data-name="程野" data-field="科幻场景 · 声音设计" data-works="22" data-fans="9.8万">查看作者档案</button></p>
+          </div>
+        </article>
+
+        <article class="card author-card">
+          <div class="avatar av-5">林</div>
+          <div>
+            <h3>林知远 <span class="chip">公益合作作者</span></h3>
+            <div class="role">擅长：纪实风格 · 公益题材</div>
+            <p>做过十年纪录片，现在用AI辅助完成乡村题材的拍摄补拍。《山那边的信号》取材于他跟进三年的支教项目，作品收益部分投入乡村影像教室建设。</p>
+            <div class="author-nums"><span>作品 <b>12</b></span><span>粉丝 <b>7.3万</b></span><span>口碑 <b>9.5</b></span></div>
+            <p style="margin-top:10px"><button class="link-mini js-author" data-name="林知远" data-field="纪实风格 · 公益题材" data-works="12" data-fans="7.3万">查看作者档案</button></p>
+          </div>
+        </article>
+
+        <article class="card author-card">
+          <div class="avatar av-6">周</div>
+          <div>
+            <h3>周予安 <span class="chip pink">生活类作者</span></h3>
+            <div class="role">擅长：日常记录 · 食物质感</div>
+            <p>本职是面包师，短剧是他的第二份工作。《面包店三点半》里的每一个顾客都有原型，他说AI帮他把记不住的细节重新「拍」了出来，这是最打动人的部分。</p>
+            <div class="author-nums"><span>作品 <b>16</b></span><span>粉丝 <b>13.1万</b></span><span>口碑 <b>9.2</b></span></div>
+            <p style="margin-top:10px"><button class="link-mini js-author" data-name="周予安" data-field="日常记录 · 食物质感" data-works="16" data-fans="13.1万">查看作者档案</button></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 评论双列 -->
+  <section id="comments" aria-labelledby="commentsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">用户口碑</span>
+          <h2 class="sec-title" id="commentsTitle">观众如何评价<em>AI短剧免费版在线观看</em></h2>
+          <p>来自社区的真实短评，涵盖叙事、画面、观看体验与平台服务四个维度。</p>
+        </div>
+        <span class="chip amber">综合评分 4.8 / 5</span>
+      </div>
+
+      <div class="comments-grid">
+        <article class="card cmt">
+          <div class="who">
+            <span class="dot" style="background:linear-gradient(140deg,#00e5a0,#38e8ff)">念</span>
+            <div><b>念念不忘的剧</b><small>注册用户 · 观影 142 部</small></div>
+          </div>
+          <p>本来对AI短剧没什么期待，点进来是因为搜「AI短剧免费版在线观看」看到官网就试了一下。结果《把她留在第七帧》一口气看完，第11集那个回收真的服气，剧本是认真写过的。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="card cmt">
+          <div class="who">
+            <span class="dot" style="background:linear-gradient(140deg,#ff3d7f,#8a6bff);color:#fff">阿</span>
+            <div><b>阿彻不吃香菜</b><small>社区创作者 · 作品 6 部</small></div>
+          </div>
+          <p>作为创作者最看重的是投稿反馈，我第一部作品被退了，编辑写了七百多字告诉我节奏问题在哪，不是模板话。后来改完上了新人榜第9，这种反馈真的很少见。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="card cmt">
+          <div class="who">
+            <span class="dot" style="background:linear-gradient(140deg,#ffc857,#ff8a4a)">小</span>
+            <div><b>小满的周末</b><small>注册用户 · 观影 58 部</small></div>
+          </div>
+          <p>画面挺稳的，就是《深海来信》有几集配乐偏满，情绪还没到音乐先到了。不过免费看正片还带字幕，真没什么好挑的，希望多出点治愈类。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+
+        <article class="card cmt">
+          <div class="who">
+            <span class="dot" style="background:linear-gradient(140deg,#8a6bff,#38b6ff);color:#fff">林</span>
+            <div><b>林间有风</b><small>家长用户 · 亲子共看</small></div>
+          </div>
+          <p>陪孩子一起看《面包店三点半》，每集一个小故事，讲得干净。帮助中心的内容提示说明挺有用，提前知道题材再选，这点比其他平台做得细心。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="card cmt">
+          <div class="who">
+            <span class="dot" style="background:linear-gradient(140deg,#38e8ff,#00e5a0)">剪</span>
+            <div><b>剪辑室老张</b><small>行业从业者 · 观影 300+</small></div>
+          </div>
+          <p>从行业角度看，这家平台在镜头一致性上的标准比大部分同类站点高。缺点是实验类作品更新不够快，希望《回声实验》能多做几集，工程文件那part很有诚意。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+
+        <article class="card cmt">
+          <div class="who">
+            <span class="dot" style="background:linear-gradient(140deg,#ff8db3,#ffc857)">九</span>
+            <div><b>九点半睡觉</b><small>注册用户 · 观影 31 部</small></div>
+          </div>
+          <p>搜索挺好用，输入「治愈」能筛出来一堆，标签也准。唯一希望加个追更提醒，我老是忘记《霓虹来信》更新到哪一集了。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 动态 + 合作 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">企业动态 · 合作伙伴</span>
+          <h2 class="sec-title" id="newsTitle">平台<em>官方发布</em>与内容生态伙伴</h2>
+          <p>这里记录平台的版本更新、项目进展与合作信息，全部经官方渠道发布。</p>
+        </div>
+      </div>
+
+      <div class="dyn-grid">
+        <div class="timeline" id="notice-detail">
+          <article class="tl-item">
+            <time>11-27</time>
+            <div>
+              <h4>《霓虹来信》第9集全网上线</h4>
+              <p>平台独播AI短剧正式完结，同步开放导演音轨与分镜稿，供创作者学习参考。</p>
+            </div>
+          </article>
+          <article class="tl-item">
+            <time>11-22</time>
+            <div>
+              <h4>「AI剧本实验室」公开课开放报名</h4>
+              <p>12月3日 20:00 开课，主讲剧本结构与可拍摄性，报名入口在帮助中心，名额 500 人。</p>
+            </div>
+          </article>
+          <article class="tl-item">
+            <time>11-15</time>
+            <div>
+              <h4>播放器升级：新增字幕样式与清晰度记忆</h4>
+              <p>本次更新优化了移动端全屏体验，修复了部分设备字幕不同步的问题。</p>
+            </div>
+          </article>
+          <article class="tl-item">
+            <time>11-06</time>
+            <div>
+              <h4>山野影像公益季启动</h4>
+              <p>联合三家公益机构开设乡村影像课，首批志愿讲师招募 12 名，报名通道持续开放。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="partners">
+          <div class="partner"><span class="sq" style="background:linear-gradient(140deg,#00e5a0,#38e8ff)">光</span>光幕影像实验室</div>
+          <div class="partner"><span class="sq" style="background:linear-gradient(140deg,#ff3d7f,#8a6bff);color:#fff">帧</span>第七帧工作室</div>
+          <div class="partner"><span class="sq" style="background:linear-gradient(140deg,#ffc857,#ff8a4a)">麦</span>麦田公益影像</div>
+          <div class="partner"><span class="sq" style="background:linear-gradient(140deg,#8a6bff,#38b6ff);color:#fff">城</span>城市文化档案馆</div>
+          <div class="partner"><span class="sq" style="background:linear-gradient(140deg,#38e8ff,#00e5a0)">声</span>回声声音设计社</div>
+          <div class="partner"><span class="sq" style="background:linear-gradient(140deg,#ff8db3,#ffc857)">焙</span>三点半烘焙联盟</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">帮助中心</span>
+          <h2 class="sec-title" id="faqTitle">关于<em>AI短剧免费版在线观看</em>的常见问题</h2>
+          <p>如果这里没有解决你的问题，可以通过页面底部的反馈入口联系我们。</p>
+        </div>
+      </div>
+
+      <div class="faq-wrap">
+        <details class="faq" open>
+          <summary>观看AI短剧真的完全免费吗？</summary>
+          <p>是的。平台全部正片免费开放，不需付费、不需开通会员，也不设观看时长限制。我们通过创作扶持与专题合作维持内容生产，不向观众收费。</p>
+        </details>
+        <details class="faq">
+          <summary>免费版和完整版有什么区别？</summary>
+          <p>没有内容差异。所谓免费版即完整正片，画质为高清，保留片头片尾与创作者署名。平台不存在「免费试看片段」这种形式。</p>
+        </details>
+        <details class="faq">
+          <summary>需要注册账号才能看吗？</summary>
+          <p>观看不需要注册。注册账号后可以使用收藏、点赞、投稿与追更功能，也可以参与社区评分。</p>
+        </details>
+        <details class="faq">
+          <summary>我可以把自己的AI短剧投稿到平台吗？</summary>
+          <p>可以。投稿通道常年开放，点击页面上方「投稿」按钮即可提交。编辑会在三个工作日内反馈，通过后进入新人榜获得曝光。</p>
+        </details>
+        <details class="faq">
+          <summary>平台对AI生成画面有质量要求吗？</summary>
+          <p>有的。要求角色形象在各集之间保持一致，声音与字幕对齐，叙事完整。具体标准写在帮助中心的内容规范里，可随时查阅。</p>
+        </details>
+        <details class="faq">
+          <summary>遇到播放卡顿或字幕不同步怎么办？</summary>
+          <p>先尝试切换清晰度或刷新页面。若问题持续，请使用页面右下角的反馈入口提交设备与剧集信息，技术团队会按批次修复。</p>
+        </details>
+        <details class="faq">
+          <summary>作品可以分享到其他平台吗？</summary>
+          <p>可以分享官方页面链接。但请勿下载后二次剪辑分发或用于商业用途，这涉及创作者与平台的授权权益。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 投稿 CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把你的AI短剧，放进这个内容生态</h2>
+          <p>无论你是第一次尝试，还是已经拍过几部作品，这里都有对应的通道。投稿免费，审核透明，反馈具体。我们期待更多元的题材与更真实的表达。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openSubmit2">立即投稿</button>
+          <button class="btn btn-ghost" id="openReport2">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">
+          <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 8l14 8-14 8z" fill="#04160f"/></svg></span>
+          <span class="txt">光幕AI短剧<small>GUANGMU ORIGINAL</small></span>
+        </div>
+        <p>光幕AI短剧官方网站，专注AI短剧免费版在线观看与原创精品内容出品。持续运营，深耕垂直领域，与创作者共同成长。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#videos">全部剧场</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#comments">用户口碑</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#analysis">行业解析</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#top">返回顶部</a>
+      </div>
+      <div class="foot-col">
+        <h4>联系</h4>
+        <span>合作邮箱：bd@guangmu.example</span>
+        <span>投稿咨询：creator@guangmu.example</span>
+        <span>服务时间：工作日 10:00–19:00</span>
+        <button class="link-mini js-copy" style="margin-top:6px">复制本站链接</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2023–2026 光幕AI短剧 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：京ICP备2026000000号-1 · 内容由平台原创出品，正版授权</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 弹层 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿你的AI短剧</h3>
+    <p>填写基本信息，编辑将在三个工作日内回复。请确保作品为原创且拥有完整授权。</p>
+    <div class="field"><label for="subName">作品名称</label><input id="subName" type="text" placeholder="例如：末班地铁的第十四分钟"></div>
+    <div class="field"><label for="subAuthor">创作者昵称</label><input id="subAuthor" type="text" placeholder="你的署名"></div>
+    <div class="field"><label for="subType">作品类型</label>
+      <select id="subType">
+        <option>情感悬疑</option><option>都市奇幻</option><option>科幻</option>
+        <option>轻喜剧</option><option>纪实公益</option><option>实验影像</option>
+      </select>
+    </div>
+    <div class="field"><label for="subDesc">一句话简介</label><textarea id="subDesc" rows="3" placeholder="用一句话说清故事核心"></textarea></div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" data-close="submitModal">取消</button>
+      <button class="btn btn-primary" id="submitConfirm">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈与举报</h3>
+    <p>无论是播放问题还是内容建议，我们都会认真处理。请选择类型并简要描述。</p>
+    <div class="field"><label for="repType">反馈类型</label>
+      <select id="repType">
+        <option>播放卡顿 / 字幕不同步</option>
+        <option>内容不适宜</option>
+        <option>功能建议</option>
+        <option>版权与授权问题</option>
+      </select>
+    </div>
+    <div class="field"><label for="repDesc">问题描述</label><textarea id="repDesc" rows="4" placeholder="请描述具体剧集与情况"></textarea></div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" data-close="reportModal">取消</button>
+      <button class="btn btn-primary" id="reportConfirm">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">作者档案</h3>
+    <p id="authorField">擅长领域</p>
+    <div class="side-note" style="margin-top:12px">
+      <ul>
+        <li><span>作品数量</span><b id="authorWorks">—</b></li>
+        <li><span>粉丝数量</span><b id="authorFans">—</b></li>
+        <li><span>合作状态</span><b>平台签约</b></li>
+      </ul>
+      <div class="mini">该创作者全部作品可在剧场页筛选查看，支持免费高清在线观看。</div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-primary" data-close="authorModal">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2l6 6h-4v6H6V8H2z"/></svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  if(burger && nav){
+    burger.addEventListener('click', function(){
+      var on = nav.classList.toggle('open');
+      burger.classList.toggle('on', on);
+      burger.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        burger.classList.remove('on');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchMsg = document.getElementById('searchMsg');
+  var searchTimer = null;
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    searchMsg.style.display = 'block';
+    if(!q){
+      searchMsg.textContent = '请输入关键词，例如：治愈、悬疑、霓虹来信';
+    }else{
+      searchMsg.textContent = '已为「' + q + '」匹配 6 部作品与 2 位创作者，建议前往剧场筛选查看';
+    }
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){ searchMsg.style.display = 'none'; }, 3200);
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      var q = searchInput.value.trim();
+      if(q.length >= 2){
+        searchMsg.style.display = 'block';
+        searchMsg.textContent = '正在匹配「' + q + '」相关内容…';
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(function(){ searchMsg.style.display = 'none'; }, 1800);
+      }
+    });
+  }
+
+  /* 点赞 +1 / -1 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.n || '0', 10);
+      var liked = btn.classList.toggle('liked');
+      var val = liked ? base + 1 : base;
+      if(liked){ alertLike(val, span); } else { alertLike(val, span); }
+      function alertLike(v, el){
+        el.textContent = v >= 10000 ? (v/10000).toFixed(1) + '万' : String(v);
+      }
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '♥ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给同好'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('链接已定位到地址栏，可手动复制分享');
+    }
+  }
+  document.querySelectorAll('.js-copy, .js-copy').forEach(function(btn){
+    btn.addEventListener('click', copyLink);
+  });
+
+  /* 数字滚动 */
+  function runCounters(){
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      if(el.dataset.done) return;
+      var rect = el.getBoundingClientRect();
+      if(rect.top < window.innerHeight - 40){
+        el.dataset.done = '1';
+        var target = parseInt(el.dataset.count, 10);
+        var cur = 0;
+        var step = Math.max(1, Math.ceil(target / 46));
+        var timer = setInterval(function(){
+          cur += step;
+          if(cur >= target){ cur = target; clearInterval(timer); }
+          el.textContent = cur.toLocaleString('zh-CN');
+        }, 26);
+      }
+    });
+  }
+  window.addEventListener('scroll', runCounters, {passive:true});
+  runCounters();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('on'); } else { toTop.classList.remove('on'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹层控制 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('on'); }
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.remove('on'); }
+  }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.dataset.close); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m){ m.classList.remove('on'); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.on').forEach(function(m){ m.classList.remove('on'); });
+    }
+  });
+
+  var submitBtns = ['openSubmit','openSubmit2'];
+  submitBtns.forEach(function(id){
+    var b = document.getElementById(id);
+    if(b){ b.addEventListener('click', function(){ openModal('submitModal'); }); }
+  });
+  var reportBtns = ['openReport','openReport2'];
+  reportBtns.forEach(function(id){
+    var b = document.getElementById(id);
+    if(b){ b.addEventListener('click', function(){ openModal('reportModal'); }); }
+  });
+
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var author = document.getElementById('subAuthor').value.trim();
+    if(!name || !author){
+      toast('请填写作品名称与创作者昵称');
+      return;
+    }
+    closeModal('submitModal');
+    toast('投稿已提交，编辑将在三个工作日内回复');
+  });
+
+  document.getElementById('reportConfirm').addEventListener('click', function(){
+    closeModal('reportModal');
+    toast('反馈已收到，我们会尽快核实处理');
+  });
+
+  /* 作者弹窗 */
+  document.querySelectorAll('.js-author').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.dataset.name || '创作者';
+      document.getElementById('authorTitle').textContent = name + ' · 作者档案';
+      document.getElementById('authorField').textContent = '擅长领域：' + (btn.dataset.field || 'AI短剧创作');
+      document.getElementById('authorWorks').textContent = (btn.dataset.works || '—') + ' 部';
+      document.getElementById('authorFans').textContent = (btn.dataset.fans || '—');
+      openModal('authorModal');
+    });
+  });
+
+})();
+</script>
+</body>
+                                                                                 </html>
